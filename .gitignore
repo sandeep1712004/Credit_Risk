@@ -1,0 +1,9 @@
+.env
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+backend/crediscore.db
+backend/artifacts/*.joblib
+!backend/artifacts/README.md
+frontend/.DS_Store
